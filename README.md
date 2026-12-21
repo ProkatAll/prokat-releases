@@ -16,6 +16,6 @@
 
 Используйте материалы, на которые у вас есть права. Prokat распространяется по [лицензии MIT](LICENSE.txt), libmpv — GNU LGPL 3, FFmpeg — GNU LGPL 3 или новее, TorrServer — GNU GPL 3. Полные тексты лицензий доступны в ZIP и в меню «О приложении».
 
-[Скачать исходники сторонних компонентов](https://github.com/ProkatAll/prokat-releases/releases/download/v1.6.5/Prokat-1.6.5-components-source.zip). При передаче программы сохраните лицензии, уведомления и доступ к соответствующим исходникам. При личной передаче приложите архив.
+В версиях 1.6.5 и 1.6.6 исходники сторонних компонентов одинаковы. [Скачать архив для обеих версий](https://github.com/ProkatAll/prokat-releases/releases/download/v1.6.6/Prokat-1.6.6-components-source.zip). При передаче программы сохраните лицензии, уведомления и доступ к соответствующим исходникам. При личной передаче приложите архив.
 
 [Animated icons by Lordicon.com](https://lordicon.com/) в веб-интерфейсе TorrServer. Если открыть его отдельно, браузер может передавать данные об устройстве и использовании страницы в Google через Firebase Analytics.
